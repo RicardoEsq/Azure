@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+
+# NestJS build output
+dist/
+
+# Logs
+logs/
+*.log
+
+# Local env
+.env
+.env.*
+
+# AWS credentials
+*.csv
+
+# Misc
+*.swp
+*.swo
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
